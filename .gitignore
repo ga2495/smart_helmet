@@ -1,0 +1,13 @@
+# Private credentials - never commit this file
+secrets.h
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.o
+*.elf
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
